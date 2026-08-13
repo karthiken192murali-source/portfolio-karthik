@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karthiken.M | AI Engineer</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{
+    font-family:Poppins,sans-serif;color:#fff;
+    background:#030000;
+    overflow-x:hidden;
+}
+body:before{
+    content:"";position:fixed;inset:0;z-index:-3;
+    background:
+      radial-gradient(circle at 20% 30%,rgba(255,0,0,.22),transparent 25%),
+      radial-gradient(circle at 80% 70%,rgba(160,0,0,.18),transparent 28%),
+      linear-gradient(135deg,#020000,#100000 50%,#030000);
+    animation: redPulse 7s ease-in-out infinite alternate;
+}
+@keyframes redPulse{
+    0%{filter:brightness(.8)}
+    100%{filter:brightness(1.35)}
+}
+body:after{
+    content:"";position:fixed;inset:-50%;z-index:-2;
+    opacity:.28;
+    background-image:
+      radial-gradient(circle,rgba(255,35,35,.95) 1px,transparent 2px),
+      radial-gradient(circle,rgba(255,0,0,.55) 1px,transparent 2px);
+    background-size:55px 55px,91px 91px;
+    animation: particles 18s linear infinite;
+    mask-image:linear-gradient(to bottom,transparent,black 20%,black 80%,transparent);
+}
+@keyframes particles{
+    from{transform:translate3d(0,0,0) rotate(0deg)}
+    to{transform:translate3d(-110px,-220px,0) rotate(8deg)}
+}
+
+nav{
+    position:fixed;top:0;width:100%;z-index:10;
+    display:flex;justify-content:space-between;align-items:center;
+    padding:18px 7%;background:rgba(3,4,12,.78);
+    backdrop-filter:blur(12px);border-bottom:1px solid rgba(0,255,255,.18)
+}
+.logo{font-family:Orbitron;color:#ff2020;font-weight:800;letter-spacing:2px}
+nav a{color:#dffcff;text-decoration:none;margin-left:24px;font-size:14px}
+nav a:hover{color:#ff2020}
+section{padding:100px 8%;min-height:100vh}
+.hero{display:flex;align-items:center;justify-content:space-between;gap:50px;padding-top:130px}
+.hero-text{max-width:700px}
+.badge{
+    display:inline-block;padding:8px 16px;border:1px solid #ff2020;
+    border-radius:30px;color:#ff2020;font-size:12px;letter-spacing:2px;
+    box-shadow:0 0 22px rgba(255,0,0,.35)
+}
+h1{
+    font-family:Orbitron;font-size:clamp(42px,7vw,82px);line-height:1.05;
+    margin:22px 0;color:#fff;text-shadow:0 0 25px rgba(255,0,0,.4)
+}
+h1 span{color:#ff2020}
+.hero p{color:#aebdca;line-height:1.8;max-width:620px}
+.btns{margin-top:28px}
+.btn{
+    display:inline-block;padding:13px 22px;margin-right:12px;border-radius:8px;
+    text-decoration:none;font-weight:600;border:1px solid #ff2020;color:#001116;
+    background:#00f5ff;box-shadow:0 0 22px rgba(0,245,255,.25)
+}
+.btn.alt{background:transparent;color:#ff2020}
+.avatar{
+    width:300px;height:300px;border-radius:25px;display:grid;place-items:center;
+    border:1px solid rgba(255,0,0,.5);
+    background:linear-gradient(145deg,rgba(0,245,255,.08),rgba(138,43,226,.12));
+    box-shadow:0 0 60px rgba(255,0,0,.18),inset 0 0 50px rgba(120,0,0,.16);
+    font-family:Orbitron;font-size:75px;color:#00f5ff
+}
+.title{font-family:Orbitron;font-size:32px;margin-bottom:45px;color:#fff}
+.title span{color:#ff2020}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{
+    background:rgba(10,13,28,.72);border:1px solid rgba(0,245,255,.16);
+    border-radius:16px;padding:28px;transition:.3s;
+    box-shadow:0 10px 40px rgba(0,0,0,.25)
+}
+.card:hover{transform:translateY(-8px);border-color:#ff2020;box-shadow:0 0 28px rgba(0,245,255,.13)}
+.card h3{font-family:Orbitron;color:#ff2020;font-size:18px;margin-bottom:12px}
+.card p,.card li{color:#aebdca;font-size:14px;line-height:1.8}
+.card ul{padding-left:18px}
+.skill{display:inline-block;margin:7px 5px 0 0;padding:9px 13px;border-radius:8px;
+       background:#10152a;border:1px solid #263450;color:#ccefff;font-size:13px}
+.contact{text-align:center;min-height:auto;padding-bottom:60px}
+.contact p{color:#aebdca;margin:10px}
+footer{text-align:center;padding:25px;color:#71808e;border-top:1px solid rgba(0,245,255,.12);font-size:12px}
+@media(max-width:800px){
+ nav .links{display:none}.hero{flex-direction:column;text-align:center}
+ .hero p{margin:auto}.avatar{width:220px;height:220px;font-size:55px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">KARTHIKEN.M</div>
+  <div class="links">
+    <a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#projects">Projects</a><a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-text">
+    <span class="badge">AI ENGINEER • GAMING UI</span>
+    <h1>Build. <span>Learn.</span><br>Innovate.</h1>
+    <p>
+      AI Engineer focused on Python, Machine Learning, Deep Learning,
+      NLP, Computer Vision and AI application development.
+    </p>
+    <div class="btns">
+      <a class="btn" href="#projects">VIEW PROJECTS</a>
+      <a class="btn alt" href="#contact">CONTACT ME</a>
+    </div>
+  </div>
+  <div class="avatar">AI</div>
+</section>
+
+<section id="about">
+  <h2 class="title">ABOUT <span>ME</span></h2>
+  <div class="card">
+    <p>
+      I am Karthiken.M, an AI Engineer with a background in Information
+      Technology and Artificial Intelligence. I enjoy building practical
+      AI systems and exploring new technologies to solve real-world problems.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="title">TECH <span>ARSENAL</span></h2>
+  <div class="grid">
+    <div class="card"><h3>Programming</h3>
+      <span class="skill">Python</span><span class="skill">NumPy</span>
+      <span class="skill">Pandas</span><span class="skill">TensorFlow</span>
+      <span class="skill">Keras</span><span class="skill">Scikit-learn</span>
+    </div>
+    <div class="card"><h3>AI / ML</h3>
+      <span class="skill">Regression</span><span class="skill">Classification</span>
+      <span class="skill">Random Forest</span><span class="skill">SVM</span>
+      <span class="skill">Neural Networks</span><span class="skill">CNN</span>
+      <span class="skill">YOLO</span><span class="skill">MobileNetV2</span>
+    </div>
+    <div class="card"><h3>NLP & Vision</h3>
+      <span class="skill">NLTK</span><span class="skill">SpaCy</span>
+      <span class="skill">BERT</span><span class="skill">LLM</span>
+      <span class="skill">Chatbots</span><span class="skill">Image Processing</span>
+      <span class="skill">Feature Extraction</span><span class="skill">Motion Detection</span>
+    </div>
+    <div class="card"><h3>Deployment</h3>
+      <span class="skill">FastAPI</span><span class="skill">Gradio</span>
+      <span class="skill">Streamlit</span><span class="skill">EDA</span>
+      <span class="skill">Data Cleaning</span>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="title">FEATURED <span>PROJECTS</span></h2>
+  <div class="grid">
+    <div class="card">
+      <h3>RecallX AI</h3>
+      <p><b>Personal Memory Recovery & Knowledge Intelligence System</b></p>
+      <p style="margin-top:12px">
+        AI-powered system that stores, searches and retrieves personal knowledge
+        from documents using OCR, embeddings and FAISS vector database.
+        Uses RAG-based intelligent search for relevant answers.
+      </p>
+    </div>
+    <div class="card">
+      <h3>DermaPilot AI</h3>
+      <p><b>Skin Disease Detection & Healthcare Assistant</b></p>
+      <p style="margin-top:12px">
+        AI-powered healthcare application that analyzes skin images using
+        deep learning to classify potential skin conditions, with image
+        preprocessing, prediction and an interactive Streamlit interface.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="title">EDU<span>CATION</span></h2>
+  <div class="card">
+    <h3>Information Technology / AI</h3>
+    <p>Sri Ramakrishna College of Arts & Science, Coimbatore</p>
+    <p>CGPA: 7.50 • Graduated: 2025</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="title">CONTACT <span>ME</span></h2>
+  <p>📍 Coimbatore, Tamil Nadu</p>
+  <p>📧 karthiken192murali@gmail.com</p>
+  <p>📱 +91 8825721569</p>
+  <div class="btns">
+    <a class="btn" href="https://github.com/karthiken192murali-source" target="_blank">GITHUB</a>
+    <a class="btn alt" href="https://www.linkedin.com/in/karthik-karthik-11095531a/" target="_blank">LINKEDIN</a>
+  </div>
+</section>
+
+<footer>© 2026 Karthiken.M • AI Engineer • Built with Python & AI mindset</footer>
+
+<canvas id="particles"></canvas>
+<style>
+#particles{position:fixed;inset:0;z-index:-1;pointer-events:none}
+</style>
+<script>
+const c=document.getElementById("particles"),x=c.getContext("2d");
+let w,h,p=[];
+function resize(){
+ w=c.width=innerWidth;h=c.height=innerHeight;
+ p=Array.from({length:110},()=>({x:Math.random()*w,y:Math.random()*h,
+ s:Math.random()*2+.4,v:Math.random()*.7+.15,a:Math.random()*.7+.2}));
+}
+function draw(){
+ x.clearRect(0,0,w,h);
+ p.forEach(q=>{
+   q.y-=q.v;
+   if(q.y<0){q.y=h;q.x=Math.random()*w}
+   x.beginPath();x.arc(q.x,q.y,q.s,0,Math.PI*2);
+   x.fillStyle=`rgba(255,${Math.floor(20+Math.random()*35)},${Math.floor(20+Math.random()*20)},${q.a})`;
+   x.shadowBlur=10;x.shadowColor="#ff0000";x.fill();
+ });
+ requestAnimationFrame(draw);
+}
+addEventListener("resize",resize);resize();draw();
+</script>
+</body>
+</html>
